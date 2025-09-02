@@ -1,0 +1,1 @@
+export { default as StatusEnum } from '@/modules/appointments/enums/status.enum'

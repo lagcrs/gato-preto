@@ -1,0 +1,32 @@
+{
+  "name": "gato-preto",
+  "version": "1.0.0",
+  "keywords": [],
+  "author": "Larissa Silva",
+  "license": "ISC",
+  "type": "module",
+  "description": "Clínica Veterinária para Gatos",
+  "scripts": {
+    "build": "tsc",
+    "start": "TS_NODE_BASEURL=./dist node -r tsconfig-paths/register dist/api/server.js",
+    "dev": "tsc-watch --onSuccess \"npm start\"",
+    "test": "jest"
+  },
+  "dependencies": {
+    "@types/express": "5.0.3",
+    "express": "5.1.0",
+    "express-types": "0.0.4",
+    "tsconfig-paths": "4.2.0",
+    "typescript": "5.9.2"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.34.0",
+    "@stylistic/eslint-plugin": "^5.2.3",
+    "@typescript-eslint/eslint-plugin": "8.41.0",
+    "@typescript-eslint/parser": "8.41.0",
+    "eslint": "^9.34.0",
+    "globals": "^16.3.0",
+    "jiti": "^2.5.1",
+    "typescript-eslint": "^8.41.0"
+  }
+}

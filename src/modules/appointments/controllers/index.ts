@@ -1,0 +1,1 @@
+export { default as AppointmentsController } from './appointments.controller'

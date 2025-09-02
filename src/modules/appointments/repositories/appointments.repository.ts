@@ -1,0 +1,1 @@
+// camada intermediária entre a regra de negócio e o banco de dados

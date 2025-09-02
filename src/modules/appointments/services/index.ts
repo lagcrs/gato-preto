@@ -1,0 +1,1 @@
+export { default as AppointmentsService } from '@/modules/appointments/services/appointments.service'

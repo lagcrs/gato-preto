@@ -1,0 +1,1 @@
+export type { default as CreateAppointmentsDTO } from '@/modules/appointments/dtos/create-appointments.dto'
