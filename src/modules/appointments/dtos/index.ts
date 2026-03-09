@@ -1,1 +1,2 @@
 export type { default as CreateAppointmentsDTO } from '@/modules/appointments/dtos/create-appointments.dto'
+export type { default as AppointmentsResponseDTO } from '@/modules/appointments/dtos/appointments-response.dto'
